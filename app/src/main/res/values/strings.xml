@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SignVocal</string>
+    <string name="nav_gloves">Gloves</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_calibrate">Calibrate</string>
+    <string name="nav_collect">Collect</string>
+    <string name="nav_dataset">Dataset</string>
+    <string name="nav_live">Live</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_bluetooth_status">Bluetooth status</string>
+    <string name="cd_empty_glove">Disconnected glove icon</string>
+    <string name="action_connect_gloves">Connect gloves</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_grant_permissions">Grant permissions</string>
+    <string name="action_enable_bluetooth">Enable Bluetooth</string>
+    <string name="action_stop_scan">Stop scan</string>
+    <string name="action_scan_again">Scan again</string>
+    <string name="action_go_to_gloves">Connect gloves</string>
+    <string name="action_go_to_collect">Record gesture</string>
+    <string name="raw_mode_warning">Recording and recognition are disabled while raw mode is on.</string>
+    <string name="calibration_dataset_warning">Recalibrating changes sensor meaning. Record an entire dataset under one calibration.</string>
+    <string name="calibration_failed_message">Failed, hold still and repeat</string>
+    <string name="dataset_empty_message">No recordings yet. Record gestures in Collect to build your dataset.</string>
+</resources>
